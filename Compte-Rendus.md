@@ -1,1 +1,1 @@
-CR du 21/04/2020 (lien à venir)
+[CR du 21/04/2020](https://docs.google.com/document/d/1JObhHoJl3iIUSG6aILXS4JNAYhaWk8obbCrtrz7gSEQ/edit?usp=sharing)
