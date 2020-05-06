@@ -1,1 +1,0 @@
-[Charte graphique](https://github.com/HerveMuller/ARt/blob/master/ARtCharteGraphique.pdf)
