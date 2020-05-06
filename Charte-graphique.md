@@ -1,1 +1,1 @@
-[link](Documents/ARtCharteGraphique (1).pdf)
+[Charte graphique](https://github.com/HerveMuller/ARt/blob/master/Documents/ARtCharteGraphique%20(1).pdf)
