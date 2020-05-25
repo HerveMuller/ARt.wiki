@@ -8,4 +8,4 @@
 
 [CR du 14/05/2020](https://docs.google.com/document/d/13IyP7MZ4bAEJvtUszsSztfDQX0rmktEH9ZmXtVqR0F8/edit)
 
-[CR du 20/05/2020]([CR du 14/05/2020](https://docs.google.com/document/d/13IyP7MZ4bAEJvtUszsSztfDQX0rmktEH9ZmXtVqR0F8/edit))
+[CR du 20/05/2020](https://docs.google.com/document/d/13IyP7MZ4bAEJvtUszsSztfDQX0rmktEH9ZmXtVqR0F8/edit))
